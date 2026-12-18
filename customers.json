@@ -1,0 +1,11 @@
+[
+  {
+    "customer_id": "C014",
+    "name": "Ashur",
+    "email": "test@exempel.se",
+    "city": "Stockholm",
+    "personal_id": "20001234-0000",
+    "org_number": "",
+    "customer_type": "privat"
+  }
+]
